@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /staff/
+Disallow: /pos/
+Disallow: /account/
+Disallow: /bag/
+Disallow: /checkout/
+Sitemap: https://sajidmahmud24k-ai.github.io/dola-fashion-website/sitemap.xml

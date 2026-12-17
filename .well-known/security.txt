@@ -1,0 +1,3 @@
+Contact: mailto:sajidmahmud24k@gmail.com
+Preferred-Languages: en, bn
+Canonical: https://sajidmahmud24k-ai.github.io/dola-fashion-website/.well-known/security.txt

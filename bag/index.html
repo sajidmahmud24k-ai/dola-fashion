@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" data-route="bag">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dola Fashion — Custom Tailoring &amp; Ready Outfits</title>
+<meta name="description" content="Dola Fashion: custom-stitched three-piece, two-piece, kurti and bridal outfits with home measurement, transparent prices and demo online booking.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#111110">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/img/dola-favicon-192.png">
+<link rel="apple-touch-icon" href="../assets/img/dola-favicon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../assets/css-views.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"Dola Fashion","description":"Custom tailoring demo store: three-piece, two-piece, kurti and bridal outfits.","currenciesAccepted":"BDT","priceRange":"৳৳"}</script>
+</head>
+<body>
+<a class="skip-link" href="#app">Skip to content</a>
+<div class="demo-banner" role="note">Design prototype with demo data — prices, reviews and outlet details are samples.</div>
+<header class="site-header" id="siteHeader">
+  <nav class="pill-nav" aria-label="Main">
+    <button class="icon-btn nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>
+    </button>
+    <a class="brand" href="../" aria-label="Dola Fashion home">
+      <img src="../assets/img/dola-logo-transparent.png" alt="Dola Fashion" width="150" height="51">
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../shop/">Shop</a></li>
+      <li><a href="../designs/">Designs</a></li>
+      <li><a href="../custom-dressmaking/">Dressmaking</a></li>
+      <li><a href="../book/">Book</a></li>
+      <li><a href="../collections/">Collections</a></li>
+      <li><a href="../blog/">Blog</a></li>
+      <li><a href="../outlet/">Outlet</a></li>
+      <li class="menu-foot"><a class="btn btn-gold" href="../book/">Book a Fitting</a> <a class="btn btn-ghost" href="../account/">My account</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <a class="icon-btn" href="../account/wishlist/" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-9-9c-1.2-2.8.6-6 3.6-6C9 5 12 8 12 8s3-3 5.4-3C20.4 5 22.2 8.2 21 11c-2 4.5-9 9-9 9z" stroke="currentColor" stroke-width="1.7" fill="none"/></svg>
+        <span class="count-badge" id="wishCount" hidden>0</span>
+      </a>
+      <a class="icon-btn" href="../bag/" aria-label="Shopping bag">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8z" stroke="currentColor" stroke-width="1.7" fill="none"/><path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.7" fill="none"/></svg>
+        <span class="count-badge" id="bagCount" hidden>0</span>
+      </a>
+      <a class="btn btn-gold btn-sm nav-cta" href="../book/">Book a Fitting</a>
+    </div>
+  </nav>
+  <div class="role-bar">
+    <label for="roleSelect">View the demo as</label>
+    <select id="roleSelect" aria-label="View the demo as"></select>
+    <span class="role-note" id="roleNote"></span>
+  </div>
+  <div class="search-panel" id="searchPanel" hidden>
+    <form id="searchForm" role="search">
+      <label class="sr-only" for="searchInput">Search products and designs</label>
+      <input id="searchInput" type="search" maxlength="60" placeholder="Search three-piece, jamdani, bridal…" autocomplete="off">
+      <button class="btn btn-dark btn-sm" type="submit">Search</button>
+    </form>
+  </div>
+</header>
+
+<div id="app" tabindex="-1"></div>
+<div id="footer"></div>
+
+<a class="bag-pill" id="bagPill" href="../bag/" hidden>
+  <span class="bag-pill-label">View bag</span>
+  <span class="bag-pill-total" id="bagPillTotal"></span>
+</a>
+<div class="toast-stack" id="toastStack" aria-live="polite"></div>
+<div class="modal-root" id="modalRoot"></div>
+<div class="curtain-transition" id="curtainTransition" aria-hidden="true"></div>
+<noscript><p class="noscript-note">This demo shop needs JavaScript for booking and the bag. Please enable JavaScript to continue.</p></noscript>
+
+<script defer src="../assets/js/data.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/anim.js"></script>
+<script defer src="../assets/js/home.js"></script>
+<script defer src="../assets/js/views.js"></script>
+<script defer src="../assets/js/footer.js"></script>
+<script defer src="../assets/js/app.js"></script>
+</body>
+</html>
